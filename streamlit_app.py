@@ -4,4 +4,4 @@ st.title('AmistadVirtual')
 st.image('file_000000009af4820ebe281d331ff53eda.webp')
 prompt= st.chat_input()
 if prompt:
-  gtts = gTTS(text=prompt,lang=es) 
+  gTTS = gTTS(text=prompt,lang=es) 
