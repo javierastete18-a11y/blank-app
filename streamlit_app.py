@@ -1,4 +1,4 @@
 import streamlit as st
 st.title('AmistadVirtual')
-st.image('modelo1')
+st.image('file_000000009af4820ebe281d331ff53eda.webp')
 st.chat.input()
